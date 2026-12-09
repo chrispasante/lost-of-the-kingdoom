@@ -1,0 +1,6 @@
+{
+  "name": "Shadows of the Lost Kingdom",
+  "description": "Pixel art fantasy Action RPG and Metroidvania set in the fallen kingdom of Eldoria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

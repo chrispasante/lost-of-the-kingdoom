@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Lost Kingdom</string>
+    <string name="game_title">SHADOWS OF THE LOST KINGDOM</string>
+    <string name="game_subtitle">ECOS DE ELDORIA</string>
+    <string name="menu_continue">CONTINUAR</string>
+    <string name="menu_new_game">NUEVA PARTIDA</string>
+    <string name="menu_viewport_lab">VISOR 640x360</string>
+    <string name="menu_settings">AJUSTES</string>
+    <string name="menu_credits">CRÓNICA</string>
+    <string name="settings_title">AJUSTES DEL SISTEMA</string>
+    <string name="settings_master_volume">Volumen General</string>
+    <string name="settings_music_volume">Música</string>
+    <string name="settings_sfx_volume">Efectos (SFX)</string>
+    <string name="settings_pixel_scaling">Escalado Entero Pixel-Perfect</string>
+    <string name="settings_touch_opacity">Opacidad Controles Táctiles</string>
+    <string name="settings_show_hud_debug">Mostrar Telemetría de Cámara</string>
+    <string name="settings_close">VOLVER</string>
+    <string name="confirm_new_game_title">¿Iniciar Nueva Partida?</string>
+    <string name="confirm_new_game_body">Existe una partida guardada. ¿Deseas sobrescribir el progreso actual?</string>
+    <string name="action_confirm">CONFIRMAR</string>
+    <string name="action_cancel">CANCELAR</string>
+    <string name="pause_title">PAUSA</string>
+    <string name="pause_resume">REANUDAR</string>
+    <string name="pause_return_menu">MENÚ PRINCIPAL</string>
+</resources>
